@@ -1,0 +1,22 @@
+body{
+    background-color: rgb(58, 40, 14);
+    color: aliceblue;
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+    color: rgb(178, 117, 180);
+}
+p{
+    text-align: justify;
+    margin: auto;
+    font-size: 1.5rem;
+}
+
+ul{
+    text-align: left;
+}
+img{
+    border-radius: 40px;
+}
