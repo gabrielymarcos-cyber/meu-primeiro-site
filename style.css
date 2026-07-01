@@ -1,12 +1,13 @@
 body{
-    background-color: rgb(58, 40, 14);
-    color: aliceblue;
+    background-color: #121F54;
+    color: #DCFEFF;
     text-align: center;
 }
 
 h1{
     text-align: center;
-    color: rgb(178, 117, 180);
+    color: #FFF197;
+   
 }
 p{
     text-align: justify;
@@ -19,4 +20,5 @@ ul{
 }
 img{
     border-radius: 40px;
+    border: solid 5px rgb(155, 216, 240);
 }
